@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Quan Ao",
+      "price": 1000
+    },
+    {
+      "id": "3",
+      "name": "Do Uong",
+      "price": 1500
+    }
+  ],
+  "todos": [
+    {
+      "id": "1",
+      "name": "Quet nha",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "name": "Choi Game",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "name": "Di choi",
+      "completed": false
+    },
+    {
+      "id": "4",
+      "name": "Rua Bat",
+      "completed": false
+    },
+    {
+      "id": "5",
+      "name": "Hoc Code",
+      "completed": false
+    }
+  ]
+}
